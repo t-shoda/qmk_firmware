@@ -1,0 +1,6 @@
+SPLIT_KEYBOARD = yes
+SERIAL_DRIVER = vendor
+
+VIA_ENABLE = yes
+
+CONSOLE_ENABLE = yes

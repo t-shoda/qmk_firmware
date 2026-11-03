@@ -1,0 +1,39 @@
+#pragma once
+
+#define MATRIX_UNSELECT_DRIVE_HIGH
+
+// シリアル通信ピン
+#define SOFT_SERIAL_PIN GP13
+// RP2040内部のプルアップ抵抗を有効化する
+#define SOFT_SERIAL_PIN_PULLUP
+
+// 自動判定をすべて無効化し、右手（MASTER_RIGHT）に固定
+//#define MASTER_LEFT
+
+// 左右識別ピンと判定
+#define SPLIT_HAND_PIN GP29
+#define SPLIT_HAND_PIN_LOW_IS_LEFT
+
+#define SPLIT_POINTING_ENABLE
+#define SPLIT_WATCHDOG_ENABLE
+#define POINTING_DEVICE_COMBINED
+#define SPLIT_LAYER_STATE_ENABLE
+#define POINTING_DEVICE_TASK_THROTTLE_MS 4
+
+// 通信タイムアウト設定
+#define FORCED_SYNC_THROTTLE_MS 100
+#define SPLIT_MAX_CONNECTION_ERRORS 10
+#define SPLIT_CONNECTION_CHECK_TIMEOUT 500
+
+// OLEDの解像度指定（128x64の場合は OLED_DISPLAY_128X64）
+#define OLED_DISPLAY_128X32
+#define OLED_TIMEOUT 60000 // 60秒無操作で消灯
+
+// I2Cピンの設定（お手元の配線に合わせてGP番号を変更してください）
+#define I2C1_SDA_PIN GP10
+#define I2C1_SCL_PIN GP14
+
+// RP2040(ChibiOS)用のI2Cドライバー指定
+// I2C1_SDA_PIN/SCL_PIN を使う場合は「I2CD1」を指定します
+// (もしI2C0_SDA_PIN等を使う場合は「I2CD0」になります)
+#define I2C_DRIVER I2CD1

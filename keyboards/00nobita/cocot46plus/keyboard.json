@@ -1,7 +1,7 @@
 {
     "keyboard_name": "cocot46plus",
     "manufacturer": "aki27",
-    "url": "",
+    "url": "https://github.com/aki27kbd/qmk_firmware",
     "maintainer": "aki27",
     "usb": {
         "vid": "0x1727",
