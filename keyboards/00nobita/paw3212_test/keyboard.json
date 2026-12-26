@@ -1,0 +1,27 @@
+{
+    "keyboard_name": "PAW3212_Test",
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "manufacturer": "anon",
+    "url": "https://github.com/t-shoda/qmk_firmware",
+    "maintainer": "anon",
+    "usb": {
+        "vid": "0xFEAE",
+        "pid": "0x0001",
+        "device_version": "1.0.0"
+    },
+    "width": 1,
+    "height": 1,
+    "matrix_pins": {
+        "cols": ["GP0"],
+        "rows": ["GP1"]
+    },
+    "diode_direction": "COL2ROW",
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"label": "K00", "x": 0, "y": 0, "matrix": [0, 0]}
+            ]
+        }
+    }
+}
